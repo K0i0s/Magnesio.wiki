@@ -17,5 +17,6 @@
 ![](https://scontent.ftij2-1.fna.fbcdn.net/v/t1.15752-9/263873277_644598833248752_6517975659950530522_n.png?_nc_cat=107&ccb=1-5&_nc_sid=ae9488&_nc_ohc=ttzH6Qmhe2oAX-yUOj3&_nc_ht=scontent.ftij2-1.fna&oh=86ede3036c9cf2812e28b9292f9c4022&oe=61D6161E)
 
 *- El árbol en el debug concuerda con la imagen anterior:*
+
 ![](https://scontent.ftij2-1.fna.fbcdn.net/v/t1.15752-9/263374223_353447509919166_4683393484078600725_n.png?_nc_cat=103&ccb=1-5&_nc_sid=ae9488&_nc_ohc=6nkxVKwLlFoAX_MLUJu&_nc_ht=scontent.ftij2-1.fna&oh=573d7bae5d8ec310573d4bb599b2b88f&oe=61D7D244)
 ![](https://scontent.ftij2-1.fna.fbcdn.net/v/t1.15752-9/263469384_437228177852568_2303708543902572138_n.png?_nc_cat=101&ccb=1-5&_nc_sid=ae9488&_nc_ohc=uOsU7t8xPj4AX-Wc1g8&_nc_ht=scontent.ftij2-1.fna&oh=62f102d13e6ebc763afd234edc015b0d&oe=61D60223)
