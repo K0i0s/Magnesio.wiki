@@ -1,5 +1,3 @@
-NOTAS POR SI PREGUNTA LA PROFE
-
 **Método buscarNodo**
  
 Tiene como parámetro un int, el cual mediante el while, va recorriendo el árbol hasta que la ID del dato sea igual al int ingresado y regresa el el nodo si es que se encuentra.
