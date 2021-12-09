@@ -1,5 +1,3 @@
-
-
 Nombre del Equipo: **EQUIPO MAGNESIO 💯** 
 
 Integrantes:
@@ -10,3 +8,5 @@ Integrantes:
 * Zaragoza Rosales Jared
 
 Grupo: 3SA
+
+[Regresar a Home](https://github.com/K0i0s/Magnesio/wiki)
