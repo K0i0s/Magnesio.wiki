@@ -1,0 +1,1 @@
+Se declaran los variables de Tipo NodoArbol, esto para poder crear las ramas que se tendran dentro del arbol binario
