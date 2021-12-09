@@ -4,9 +4,9 @@ El contenido de esta wiki abarca lo realizado en el proyecto final de la Materia
 
 ## Directorio
 
-[Clase NodoArbol.java](https://github.com/K0i0s/Magnesio/wiki/ArbolBinario.java)
+[Clase NodoArbol.java](https://github.com/K0i0s/Magnesio/wiki/NodoArbol.java)
 
-[Clase ArbolBinario.java](https://github.com/K0i0s/Magnesio/wiki/NodoArbol.java)
+[Clase ArbolBinario.java](https://github.com/K0i0s/Magnesio/wiki/ArbolBinario.java)
 
 [Verificación de Creación del Árbol Binario](https://github.com/K0i0s/Magnesio/wiki/Verificaci%C3%B3n-de-Creaci%C3%B3n-del-%C3%81rbol-Binario)
 
