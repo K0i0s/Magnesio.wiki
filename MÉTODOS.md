@@ -2,15 +2,15 @@
  
 Tiene como parámetro un int, el cual mediante el while, va recorriendo el árbol hasta que la ID del dato sea igual al int ingresado y regresa el el nodo si es que se encuentra.
 
-
-
 # **Método Inorden** 
 
-Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo); sigue el orden de visitar subárbol izquierdo en inorden, raiz y subarbol derecho en inorden. (menor a mayor básicamente)
+Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo); sigue el orden de visitar subárbol izquierdo en inorden, raiz y subarbol derecho en inorden. 
 
 # **Método Preorden** 
 
-Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo); sigue el orden de visitar raíz, subarbol izquierdo en preorden y subarbol derecho en preorden.
+Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo); sigue el orden de visitar raíz, subarbol izquierdo en preorden y subarbol derecho en preorden. (Menor a mayor básicamente.)
+
+![](https://images4.programmerclick.com/999/0b/0bfc5f44dd91cedbbafc0148f74b5d47.gif)
 
 # **Método Postorden** 
 
