@@ -2,26 +2,26 @@ Se declaran los objetos de Tipo NodoArbol, esto para poder crear las ramas que s
 
 Sus respectivos atributos son:
 
-_**Trabajador dato**_
+* _**Trabajador dato**_
 
-_**NodoArbol izq**_
+* _**NodoArbol izq**_
 
-_**NodoArbol der**_
+* _**NodoArbol der**_
 
 En esta clase tiene los constructores de:
 
-**_public NodoArbol(Trabajador valor)_**
+* **_public NodoArbol(Trabajador valor)_**
 
-**_public NodoArbol(NodoArbol ramaIzdo, Trabajador valor, NodoArbol ramaDcho)_**
+* **_public NodoArbol(NodoArbol ramaIzdo, Trabajador valor, NodoArbol ramaDcho)_**
 
 Así como sus respectivos Getters and Setters
 
-* public Object valorNodo() 
-* public NodoArbol subarbolIzdo() 
-* public NodoArbol subarbolDecho()
-* public void nuevoValor(Trabajador valor)
-* public void ramaIzdo(NodoArbol izq)
-* public void ramaDcho(NodoArbol der)
-* public Trabajador getDato()
-* public void setDato(Trabajador dato) 
+*  public Object valorNodo() 
+*  public NodoArbol subarbolIzdo() 
+*  public NodoArbol subarbolDecho()
+*  public void nuevoValor(Trabajador valor)
+*  public void ramaIzdo(NodoArbol izq)
+*  public void ramaDcho(NodoArbol der)
+*  public Trabajador getDato()
+*  public void setDato(Trabajador dato)
    
