@@ -1,0 +1,1 @@
+![Barras](https://www.google.com/search?q=codigo+imagenes&rlz=1C1CHBF_esMX961MX961&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjZsJjqzdX0AhUgCTQIHcwFB2sQ_AUoAXoECAEQAw&biw=901&bih=532&dpr=1#imgrc=026Wo-JpKYiPLM)
