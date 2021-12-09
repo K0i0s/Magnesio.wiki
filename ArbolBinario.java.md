@@ -1,3 +1,4 @@
+[Regresar a Home](https://github.com/K0i0s/Magnesio/wiki)
 # **MÉTODOS**
 ##  **Método buscarNodo**
  
