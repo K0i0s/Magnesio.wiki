@@ -46,6 +46,8 @@ Pide la ID, la busca y si la encuentra ejecuta el método eliminarNodo.
 
 Tiene como parámetro un int que se obtiene cuando se pide la ID en eliminarRegistro, recorre el árbol hasta encontrar el nodo con ID igual y hace que su valor sea nulo, en caso de tener hijos, usa el método obtenerReemplazo para reemplazar su valor por el hijo derecho o si no tiene por el izquierdo.
 
+![](https://programmerclick.com/images/62/e9e73f41582a885a59a647efe4e0c776.gif)
+
 ## **Método obtenerReemplazo** 
 
 Obtiene el dato del hijo del nodo a eliminar, si tiene hijo derecho regresa el dato de ese y si tiene izquierdo regresa ese.
