@@ -1,5 +1,7 @@
+# DESCRIPCIÓN GENERAL
 Se declaran los objetos de Tipo NodoArbol, esto para poder crear las ramas que se tendran dentro del arbol binario, tambien se crea un objeto de tipo Trabajador, dentro de esta clase se delcaran el constructor así como los respectivos Getters y Setters.
 
+# ATRIBUTOS
 Sus respectivos atributos son:
 
 * _**Trabajador dato**_
@@ -8,12 +10,14 @@ Sus respectivos atributos son:
 
 * _**NodoArbol der**_
 
+# CONSTRUCTORES
 En esta clase tiene los constructores de:
 
 * **_public NodoArbol(Trabajador valor)_**
 
 * **_public NodoArbol(NodoArbol ramaIzdo, Trabajador valor, NodoArbol ramaDcho)_**
 
+# MÉTODOS GETTERS Y SETTERS
 Así como sus respectivos Getters and Setters
 
 *  public Object valorNodo() 
