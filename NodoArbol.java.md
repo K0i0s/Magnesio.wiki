@@ -8,3 +8,20 @@ _**NodoArbol izq**_
 
 _**NodoArbol der**_
 
+En esta clase tiene los constructores de:
+
+**_public NodoArbol(Trabajador valor)_**
+
+**_public NodoArbol(NodoArbol ramaIzdo, Trabajador valor, NodoArbol ramaDcho)_**
+
+Así como sus respectivos Getters and Setters
+
+* public Object valorNodo() 
+* public NodoArbol subarbolIzdo() 
+* public NodoArbol subarbolDecho()
+* public void nuevoValor(Trabajador valor)
+* public void ramaIzdo(NodoArbol izq)
+* public void ramaDcho(NodoArbol der)
+* public Trabajador getDato()
+* public void setDato(Trabajador dato) 
+   
