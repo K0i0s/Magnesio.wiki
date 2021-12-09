@@ -2,6 +2,8 @@
 # **DESCRIPCIÓN GENERAL**
 En esta clase se forma el árbol con sus respectivos métodos que lo modifican agregando u eliminando algún nodo, además se encuentran los métodos que nos permiten manejar las entradas de datos del usuario, nos permitirán crear objetos Trabajadores mediante ello e insertarlos dentro del árbol, ver los diferentes recorridos con los datos de Trabajadores, etc.
 
+# **
+
 # **MÉTODOS**
 ##  **Método buscarNodo**
  
