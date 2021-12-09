@@ -1,7 +1,7 @@
-# ENLACES DE LAS DIFERENTES PÁGINAS
+## Directorio
 
-## [Clase NodoArbol.java](https://github.com/K0i0s/Magnesio/wiki/ArbolBinario.java)
+[Clase NodoArbol.java](https://github.com/K0i0s/Magnesio/wiki/ArbolBinario.java)
 
-## Clase ArbolBinario.java
+Clase ArbolBinario.java
 
-## Verificación de Creación del Árbol Binario
+Verificación de Creación del Árbol Binario
