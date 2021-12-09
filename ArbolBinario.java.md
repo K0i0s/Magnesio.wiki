@@ -8,6 +8,7 @@ Tiene como parámetro un int, el cual mediante el while, va recorriendo el árbo
 Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo); sigue el orden de visitar subárbol izquierdo en inorden, raiz y subarbol derecho en inorden. 
 
 ![](https://compilandoconocimiento.files.wordpress.com/2017/01/inorden.gif?w=323&h=242)
+
 ## **Método Preorden** 
 
 Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo); sigue el orden de visitar raíz, subarbol izquierdo en preorden y subarbol derecho en preorden. (Menor a mayor básicamente.)
@@ -17,6 +18,8 @@ Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo)
 ## **Método Postorden** 
 
 Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo); sigue el orden de visitar subárbol izquierdo en postorden, subarbol derecho en postorden y raíz.
+
+![](https://compilandoconocimiento.files.wordpress.com/2017/01/postorden.gif?w=325&h=244)
 
 ## **Método agregarNodo** 
 
