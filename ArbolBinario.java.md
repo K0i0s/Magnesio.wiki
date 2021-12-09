@@ -56,3 +56,5 @@ Pregunta por la ID del trabajador a editar, pregunta que dato se va a cambiar, y
 ## **Método menu** 
 
 Da acceso a todos las acciones(método) principales del programa y se ejecuta en la clase main EjecutarMenu.
+
+[Regresar a Home](https://github.com/K0i0s/Magnesio/wiki)
