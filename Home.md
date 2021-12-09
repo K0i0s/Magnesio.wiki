@@ -1,3 +1,7 @@
+# BIENVENIDO A NUESTRA WIKI
+
+El contenido de esta wiki consta de la descripción de las clases de NodoArbol.java, ArbolBinario.java y se muestra un ejemplo de la creación del árbol binario.
+
 ## Directorio
 
 [Clase NodoArbol.java](https://github.com/K0i0s/Magnesio/wiki/ArbolBinario.java)
