@@ -1,51 +1,53 @@
-**Método buscarNodo**
+# **Método buscarNodo**
  
 Tiene como parámetro un int, el cual mediante el while, va recorriendo el árbol hasta que la ID del dato sea igual al int ingresado y regresa el el nodo si es que se encuentra.
 
-**Método Inorden** 
+
+
+# **Método Inorden** 
 
 Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo); sigue el orden de visitar subárbol izquierdo en inorden, raiz y subarbol derecho en inorden. (menor a mayor básicamente)
 
-**Método Preorden** 
+# **Método Preorden** 
 
 Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo); sigue el orden de visitar raíz, subarbol izquierdo en preorden y subarbol derecho en preorden.
 
-**Método Postorden** 
+# **Método Postorden** 
 
 Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo); sigue el orden de visitar subárbol izquierdo en postorden, subarbol derecho en postorden y raíz.
 
-**Método agregarNodo** 
+# **Método agregarNodo** 
 
 Parámetro tipo Trabajador, verifica que la ID sea menor o mayor recorriendo el árbol y determinando si ponerlo a la derecha o la izquierda, cuando encuentra un hijo nulo, lo reemplaza.
 
-**Método contador** 
+# **Método contador** 
 
 Regresa el número de elementos del árbol.
 
-**Método agregarRegistro**
+# **Método agregarRegistro**
 
 Checa que existan IDs disponibles y ejecuta el método de agregarNodo si hay espacio.
 
-**Método pedirDatos**
+# **Método pedirDatos**
 
 Pide valores de entrada para crear un objeto Trabajador.
 
-**Método eliminarRegistro**
+# **Método eliminarRegistro**
  
 Pide la ID, la busca y si la encuentra ejecuta el método eliminarNodo.
 
-**Método eliminarNodo** 
+# **Método eliminarNodo** 
 
 Tiene como parámetro un int que se obtiene cuando se pide la ID en eliminarRegistro, recorre el árbol hasta encontrar el nodo con ID igual y hace que su valor sea nulo, en caso de tener hijos, usa el método obtenerReemplazo para reemplazar su valor por el hijo derecho o si no tiene por el izquierdo.
 
-**Método obtenerReemplazo** 
+# **Método obtenerReemplazo** 
 
 Obtiene el dato del hijo del nodo a eliminar, si tiene hijo derecho regresa el dato de ese y si tiene izquierdo regresa ese.
 
-**Método modificarRegistro** 
+# **Método modificarRegistro** 
 
 Pregunta por la ID del trabajador a editar, pregunta que dato se va a cambiar, y reemplaza el dato con el de entrada con un set segun el atributo.
 
-**Método menu** 
+# **Método menu** 
 
 Da acceso a todos las acciones(método) principales del programa y se ejecuta en la clase main EjecutarMenu.
