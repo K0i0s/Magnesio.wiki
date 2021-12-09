@@ -1,1 +1,0 @@
-![Barras Mercado](https://www.optimaweb.es/wp-content/uploads/2019/04/qr.jpg)
