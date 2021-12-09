@@ -1,4 +1,6 @@
-Grupo: 3SA
+
+
+**EQUIPO MAGNESIO 💯** 
 
 Integrantes:
 * Becerra Camacho Yanni
@@ -6,3 +8,5 @@ Integrantes:
 * Escobar Ceseña Ricardo
 * Ramos Leal Cesar Francisco
 * Zaragoza Rosales Jared
+
+Grupo: 3SA
