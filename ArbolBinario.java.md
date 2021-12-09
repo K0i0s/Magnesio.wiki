@@ -26,6 +26,8 @@ Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo)
 
 Parámetro tipo Trabajador, verifica que la ID sea menor o mayor recorriendo el árbol y determinando si ponerlo a la derecha o la izquierda, cuando encuentra un hijo nulo, lo reemplaza.
 
+![](https://programmerclick.com/images/425/0aaf107e268b3bbedb27561f707c3099.gif)
+
 ## **Método contador** 
 
 Regresa el número de elementos del árbol.
