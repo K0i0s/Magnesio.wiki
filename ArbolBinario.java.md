@@ -13,7 +13,7 @@ Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo)
 
 Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo); sigue el orden de visitar raíz, subarbol izquierdo en preorden y subarbol derecho en preorden. (Menor a mayor básicamente.)
 
-![](https://images4.programmerclick.com/999/0b/0bfc5f44dd91cedbbafc0148f74b5d47.gif)
+https://compilandoconocimiento.files.wordpress.com/2017/01/preorden.gif?w=321&h=241
 
 ## **Método Postorden** 
 
