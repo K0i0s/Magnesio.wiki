@@ -20,7 +20,7 @@ Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo)
 
 Como parámetro tiene el nodo árbol de la raíz, se llama a si mismo(iterativo); sigue el orden de visitar subárbol izquierdo en postorden, subarbol derecho en postorden y raíz.
 
-![](https://compilandoconocimiento.files.wordpress.com/2017/01/postorden.gif?w=325&h=244)
+![](https://1.bp.blogspot.com/-fH5ZPD0wnhY/XdR4qIbToJI/AAAAAAAABBE/qqj4mQJ23HM0irqCnfUJhsNxO6kn-PQ5QCNcBGAsYHQ/s1600/3gwfkm.gif)
 
 ## **Método agregarNodo** 
 
